@@ -27,6 +27,10 @@ OpenCalc is being developed to bridge the gap in the market between low-function
 
 * [Nicolas Kekkou](https://github.com/NicolasKekkou)
 
+## Status
+
+* Early Development/Planning Stages
+
 ## License
 
 * MIT License
