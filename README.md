@@ -33,4 +33,5 @@ OpenCalc is being developed to bridge the gap in the market between low-function
 
 ## License
 
-* MIT License
+* Software License: `MIT License`
+* Hardware License: `CERN Open Hardware Licence Version 2 - Permissive`
