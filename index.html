@@ -1,178 +1,47 @@
 <!DOCTYPE html>
-<html lang="en">
+<html data-bs-theme="light" lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>OpenCalc — Open-Source Graphing Calculator</title>
-<style>
-  :root {
-    --bg: #0d1117;
-    --card: #161b22;
-    --border: #30363d;
-    --text: #e6edf3;
-    --muted: #8b949e;
-    --accent: #f97316;
-    --green: #3fb950;
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    line-height: 1.6;
-    padding: 0 20px;
-  }
-  .wrap { max-width: 900px; margin: 0 auto; }
-  header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 24px 0;
-    border-bottom: 1px solid var(--border);
-  }
-  .brand { font-family: monospace; font-weight: 700; font-size: 1.2rem; }
-  .brand span { color: var(--accent); }
-  nav a { color: var(--muted); text-decoration: none; margin-left: 20px; font-size: 0.9rem; }
-  nav a:hover { color: var(--text); }
-  .hero { padding: 72px 0 56px; border-bottom: 1px solid var(--border); }
-  .pill {
-    display: inline-block;
-    font-family: monospace;
-    font-size: 0.8rem;
-    color: var(--accent);
-    border: 1px solid var(--accent);
-    padding: 3px 10px;
-    border-radius: 99px;
-    margin-bottom: 16px;
-  }
-  h1 { font-size: 2.6rem; line-height: 1.2; margin-bottom: 16px; }
-  .lead { color: var(--muted); font-size: 1.1rem; max-width: 640px; margin-bottom: 28px; }
-  .btns { display: flex; gap: 12px; flex-wrap: wrap; }
-  .btn {
-    padding: 10px 20px;
-    border-radius: 6px;
-    text-decoration: none;
-    font-weight: 600;
-    font-size: 0.95rem;
-  }
-  .btn-primary { background: var(--accent); color: #0d1117; }
-  .btn-ghost { background: var(--card); color: var(--text); border: 1px solid var(--border); }
-  .term {
-    margin-top: 40px;
-    background: #010409;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 18px;
-    font-family: monospace;
-    font-size: 0.88rem;
-  }
-  .term .c { color: var(--muted); }
-  .term .p { color: var(--green); }
-  section { padding: 56px 0; border-bottom: 1px solid var(--border); }
-  h2 { font-size: 1.5rem; margin-bottom: 24px; }
-  .grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-    gap: 16px;
-  }
-  .card {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 20px;
-  }
-  .card h3 { font-size: 1.05rem; margin-bottom: 8px; color: var(--accent); }
-  .card p { color: var(--muted); font-size: 0.92rem; }
-  footer {
-    padding: 32px 0;
-    color: var(--muted);
-    font-size: 0.88rem;
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 12px;
-  }
-  footer a { color: var(--muted); text-decoration: none; margin-left: 16px; }
-  footer a:hover { color: var(--text); }
-</style>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/css/bss-overrides.css">
+    <link rel="stylesheet" href="assets/css/Navbar-Centered-Brand-icons.css">
 </head>
+
 <body>
-<div class="wrap">
-  <header>
-    <div class="brand"><span>&gt;_</span> OpenCalc</div>
-    <nav>
-      <a href="#features">Features</a>
-      <a href="#goals">Goals</a>
-      <a href="https://github.com">GitHub</a>
+    <nav class="navbar navbar-expand-md bg-body py-3">
+        <div class="container"><a class="navbar-brand d-flex align-items-center" href="index.html"><span class="bs-icon-sm bs-icon-rounded bs-icon-primary d-flex justify-content-center align-items-center me-2 bs-icon"><svg class="bi bi-calculator" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
+                        <path d="M12 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1zM4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2z"></path>
+                        <path d="M4 2.5a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-.5.5h-7a.5.5 0 0 1-.5-.5zm0 4a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm0 3a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm0 3a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm3-6a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm0 3a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm0 3a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm3-6a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v1a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5zm0 3a.5.5 0 0 1 .5-.5h1a.5.5 0 0 1 .5.5v4a.5.5 0 0 1-.5.5h-1a.5.5 0 0 1-.5-.5z"></path>
+                    </svg></span><span>OpenCalc</span></a><button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navcol-4"><span class="visually-hidden">Toggle navigation</span><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse flex-grow-0 order-md-first" id="navcol-4">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"></li>
+                    <li class="nav-item"></li>
+                </ul>
+                <div class="d-md-none my-2"><button class="btn btn-light me-2" type="button">Button</button><button class="btn btn-primary" type="button">Button</button></div>
+            </div>
+            <div class="d-none d-md-block"></div>
+        </div>
     </nav>
-  </header>
-
-  <div class="hero">
-    <div class="pill">OPEN HARDWARE + RUST OS</div>
-    <h1>The open-source graphing calculator built from scratch.</h1>
-    <p class="lead">Bridging the gap between budget calculators and expensive proprietary handhelds with a Rust OS, local AI vision, and a UNIX-style CLI.</p>
-    <div class="btns">
-      <a class="btn btn-primary" href="https://github.com">View Repository</a>
-      <a class="btn btn-ghost" href="#goals">Project Goals</a>
-    </div>
-    <div class="term">
-      <div class="c"># Compile a community extension</div>
-      <div><span class="p">opencalc:~$</span> opencalc-make build solver.rs</div>
-      <br>
-      <div class="c"># Run Python scripting or local AI equation capture</div>
-      <div><span class="p">opencalc:~$</span> python3 graph.py --fn "sin(x)/x"</div>
-    </div>
-  </div>
-
-  <section id="features">
-    <h2>Core Features</h2>
-    <div class="grid">
-      <div class="card">
-        <h3>Rust Operating System</h3>
-        <p>Memory-safe, bare-metal OS built in Rust for fast boot times and deterministic performance.</p>
-      </div>
-      <div class="card">
-        <h3>Camera &amp; Local AI</h3>
-        <p>Built-in camera module for offline equation recognition and local AI problem solving.</p>
-      </div>
-      <div class="card">
-        <h3>opencalc-make Compiler</h3>
-        <p>Dedicated toolchain for building and installing community-created math extensions.</p>
-      </div>
-      <div class="card">
-        <h3>UNIX CLI &amp; Python</h3>
-        <p>Full command-line environment with Python scripting and SSH remote access.</p>
-      </div>
-      <div class="card">
-        <h3>Multi-Architecture</h3>
-        <p>Bootloader and schematics designed for RISC-V, Xtensa, and ARM processors.</p>
-      </div>
-      <div class="card">
-        <h3>Web Flasher</h3>
-        <p>Browser-based companion web app for simple USB firmware flashing and updates.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="goals">
-    <h2>Engineering Goals</h2>
-    <div class="grid">
-      <div class="card"><p>01. Bootloader for RISC-V, Xtensa &amp; ARM</p></div>
-      <div class="card"><p>02. Custom PCB &amp; multi-chip schematics</p></div>
-      <div class="card"><p>03. 3D-printable enclosure design</p></div>
-      <div class="card"><p>04. Graphing GUI &amp; SSH support</p></div>
-      <div class="card"><p>05. Web app for browser flashing</p></div>
-      <div class="card"><p>06. opencalc-make extension compiler</p></div>
-    </div>
-  </section>
-
-  <footer>
-    <div>Built by Nicolas Kekkou</div>
-    <div>
-      <a href="https://github.com/blob/main/LICENSE">MIT License</a>
-      <a href="https://github.com/blob/main/LICENSE-HARDWARE">CERN-OHL-P v2</a>
-    </div>
-  </footer>
-</div>
+    <h2 class="text-center mt-4 pt-3 mb-2 pb-0 mx-4 px-4">Discover the open-source calculator</h2>
+    <p class="mt-0 mb-3 mx-4 py-3">An open-source graphing calculator being developed to bridge the gap between budget basic calculators and premium ones with more niche features by supporting many affordable and some more expensive chipset architectures and many community upgrades.</p>
+    <footer class="text-center bg-body mt-10" data-bs-theme="light">
+        <div class="container py-4 py-lg-5">
+            <ul class="list-inline">
+                <li class="list-inline-item me-4"></li>
+            </ul><a class="text-center link-body-emphasis" href="#">Home</a>
+            <ul class="list-inline">
+                <li class="list-inline-item"><a href="https://github.com/NicolasKekkou/OpenCalc"><svg class="bi bi-github text-body" xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor" viewBox="0 0 16 16">
+                            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8"></path>
+                        </svg></a></li>
+            </ul>
+            <p class="text-body mb-0">Copyright © 2026 Kekkos Technologies</p>
+        </div>
+    </footer>
+    <script src="assets/bootstrap/js/bootstrap.min.js"></script>
 </body>
+
 </html>
