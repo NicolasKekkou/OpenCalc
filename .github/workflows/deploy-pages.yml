@@ -22,10 +22,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-        with:
-          ref: main
+      - name: Clone SHA-256 repository
+        run: git clone --depth=1 --branch main "https://x-access-token:${{ github.token }}@https://github.com{{ github.repository }}.git" .
 
       - name: Setup GitHub Pages
         uses: actions/configure-pages@v5
