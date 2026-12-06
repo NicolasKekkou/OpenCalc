@@ -23,8 +23,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Clone SHA-256 repository
-        run: git clone --depth=1 --branch main "https://x-access-token:${{ github.token }}@https://github.com{{ github.repository }}.git" .
-
+        run: git clone --depth=1 --branch main https://github.com/NicolasKekkou/OpenCalc.git .
+        
       - name: Setup GitHub Pages
         uses: actions/configure-pages@v5
 
