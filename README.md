@@ -65,4 +65,4 @@ OpenCalc is an early-stage open-source project by Kekkos Technologies.
 * **[Nicolas Kekkou](https://github.com/NicolasKekkou)** - Creator & Lead Developer
 
 ---
-*No walled garden. No lock-in. Just open hardware.*
+*No pay-wall. Just open hardware.*
